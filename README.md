@@ -6,6 +6,9 @@ A small call sheet app: enter a shoot day, add scenes and cast, and share a time
     npm install
     npm run dev        # local
     npm test           # tests
+
+Open [http://localhost:5173/](http://localhost:5173/) in your browser.
+
 Deploy the folder to Vercel. For the AI paste helper, set `GEMINI_API_KEY` (optional `GEMINI_MODEL`). Without it, a simple rule-based parser is used.
 
 ## Decisions
@@ -22,4 +25,6 @@ Deploy the folder to Vercel. For the AI paste helper, set `GEMINI_API_KEY` (opti
 
 ## How I used AI
 Claude generated the first version of the app in plain JavaScript from the assignment brief, then converted it to React at my request.
-(Add what you checked, changed and decided yourself.)
+ I have tested and verified each section and functionalities
+ In Future i Would like to add a system of creating scenes from images taken from books/pappers
+ and more detailling to each scene,character and everything
