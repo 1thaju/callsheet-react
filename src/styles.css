@@ -1,0 +1,19 @@
+  :root { color-scheme: light; --ink:#16202a; --paper:#fff; --line:#c9d1d9; --slate:#f2c230; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.4 system-ui,sans-serif; color:var(--ink); background:var(--paper); }
+  main { max-width:640px; margin:auto; padding:16px; }
+  h2 { font-size:1.1rem; margin:28px 0 8px; border-bottom:3px solid var(--ink); }
+  input, textarea, button { font:inherit; padding:10px; border:1px solid var(--line); border-radius:6px; min-width:0; }
+  input, textarea { width:100%; background:#fff; color:var(--ink); }
+  label { display:block; margin:8px 0; }
+  button { background:var(--ink); color:#fff; cursor:pointer; }
+  form { display:grid; gap:8px; margin-top:8px; }
+  .call { background:var(--slate); padding:16px; border-radius:8px; }
+  .call b { display:block; font-size:4rem; line-height:1; font-variant-numeric:tabular-nums; }
+  .call span { overflow-wrap:anywhere; }
+  .row { display:grid; grid-template-columns:4.5rem 1fr auto; gap:8px; padding:10px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  .row time { font-weight:700; font-variant-numeric:tabular-nums; }
+  .row button { background:none; color:var(--ink); padding:0 8px; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:24px; }
+  .view .edit { display:none; }
+  @media print { .edit, .actions { display:none !important; } .call { border:2px solid var(--ink); background:none; } }
